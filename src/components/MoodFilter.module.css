@@ -1,0 +1,39 @@
+.section {
+  max-width: 900px;
+  margin: 40px auto 0;
+  padding: 0 20px;
+  text-align: center;
+}
+.heading {
+  font-size: 0.95rem;
+  color: var(--muted);
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+.btn {
+  border: 2px solid transparent;
+  background: var(--card);
+  color: var(--text);
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.25s;
+  font-family: inherit;
+}
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(224, 64, 251, 0.3);
+}
+.active {
+  border-color: var(--accent1);
+  background: linear-gradient(135deg, rgba(224,64,251,0.2), rgba(0,229,255,0.1));
+  box-shadow: 0 0 20px rgba(224, 64, 251, 0.4);
+}
